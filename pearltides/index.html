@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>捡个珍珠 · Pearl Tides | Pearl Tides</title>
+<style>body{margin:auto;padding:5vh 6vw;max-width:680px;background:#eefaf8;color:#163e50;font:17px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}nav,footer{display:flex;flex-wrap:wrap;gap:1em}a{color:#006569;text-underline-offset:4px}main{background:white;padding:clamp(16px,5vw,40px);border-radius:24px;margin:24px 0}h1{margin:0;font-size:2em}h2{font-size:1.2em;margin:1.5em 0 0}p{margin:.6em 0}b{color:#97505b}</style>
+<nav><a href="index.html">捡个珍珠 · Pearl Tides</a><a href="?lang=zh#zh">中文</a><a href="?lang=en#en">English</a></nav>
+<main><section id="zh"><h1>捡个珍珠</h1><p>轻点珍珠，集齐三颗同色珍珠合上贝壳。通关后回到大厅，用收集的珍珠完成画作。</p></section><section id="en" lang="en"><h1>Pearl Tides</h1><p>Tap three pearls of one color to close a shell. After a win, return to the lobby to finish a picture with your pearls. The game interface is in Simplified Chinese.</p></section>
+<hr><b>联系我们 · Contact</b><br><a href="mailto:3227034383@qq.com">3227034383@qq.com</a></main>
+<footer><a href="privacy.html">隐私政策 · Privacy</a><a href="support.html">技术支持 · Support</a></footer>
+<script>const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'zh'
+document.documentElement.lang=lang==='en'?'en':'zh-Hans'
+document.querySelector(lang==='en'?'#zh':'#en').hidden=true
+for(const link of document.querySelectorAll('a[href$=".html"]'))link.search='?lang='+lang</script></html>
